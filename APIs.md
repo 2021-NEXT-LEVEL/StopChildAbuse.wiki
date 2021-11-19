@@ -9,7 +9,7 @@
 ## User
 <code>POST /user/request</code> : 사용자 요청  
 <code>POST /user/result</code> : 사용자의 전체 요청 기록 리스트   
-<code>GET /user/result/{postID}</code> : 사용자 요청 기록
+<code>POST /user/result/{postID}</code> : 사용자 요청 기록
 
 ## Admin
 <code>GET /admin/checkRequest</code> : 전체 사용자의 요청 기록 리스트   
