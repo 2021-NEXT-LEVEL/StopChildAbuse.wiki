@@ -15,3 +15,4 @@
 <code>GET /master/checkRequest</code> : 전체 사용자의 요청 기록 리스트   
 <code>POST /master/checkRequest/{postID}</code> : 사용자 요청 기록   
 <code>POST /master/confirmRequest/{postID}</code> : 적절성 체크 
+<code>POST /master/selectChild</code> : 아이 선택
