@@ -12,5 +12,6 @@
 <code>POST /user/result/{postID}</code> : 사용자 요청 기록
 
 ## Admin
-<code>GET /admin/checkRequest</code> : 전체 사용자의 요청 기록 리스트   
-<code>POST /admin/checkRequest/{postID}</code> : 사용자 요청 기록   
+<code>GET /master/checkRequest</code> : 전체 사용자의 요청 기록 리스트   
+<code>POST /master/checkRequest/{postID}</code> : 사용자 요청 기록   
+<code>POST /master/confirmRequest/{postID}</code> : 적절성 체크 
