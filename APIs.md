@@ -9,8 +9,8 @@
 ## User
 <code>POST /user/request</code> : 사용자 요청  
 <code>POST /user/result</code> : 사용자의 전체 요청 기록 리스트   
-<code>POST /user/result/{postID}</code> : 사용자 요청 기록
-<code>POST /user/userDecode</code> : 사용자가 입력한 암호키 전달
+<code>POST /user/result/{postID}</code> : 사용자 요청 기록  
+<code>POST /user/userDecode</code> : 사용자가 입력한 암호키 전달 
 
 ## Admin
 <code>GET /master/getUserList</code> : 전체 가입된 사용자 리스트  
